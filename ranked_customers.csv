@@ -1,0 +1,200 @@
+customer_id,customer_name,region,total_sales
+RH-19495,"Rick Hansen",East,2309.65
+JR-16210,"Justin Ritter",Oceania,3709.4
+CR-12730,"Craig Reiter",Oceania,5175.17
+KM-16375,"Katherine Murray",Central,2892.51
+RH-9495,"Rick Hansen",Africa,2832.96
+JM-15655,"Jim Mitchum",Oceania,2862.68
+TS-21340,"Toby Swindell",Oceania,1822.08
+MB-18085,"Mick Brown",Oceania,5244.84
+JW-15220,"Jane Waco",West,5083.96
+JH-15985,"Joseph Holt",South,4297.64
+GM-14695,"Greg Maxwell",South,4164.05
+AJ-10780,"Anthony Jacobs","Central Asia",4626.15
+MM-7260,"Magdelene Morse",EMEA,2616.96
+VF-21715,"Vicky Freymann",South,2221.8
+PF-19120,"Peter Fuller","North Asia",3701.52
+BP-11185,"Ben Peterman",Central,1869.59
+TB-21175,"Thomas Boland",South,2249.91
+PJ-18835,"Patrick Jones",South,7958.58
+JS-15685,"Jim Sink",Oceania,2565.59
+RH-9555,"Ritsa Hightower",Africa,3409.74
+AB-600,"Ann Blume",EMEA,1977.72
+SA-20830,"Sue Ann Reed",Central,2735.95
+JK-15325,"Jason Klamczynski","North Asia",2754
+LB-16795,"Laurel Beltran",North,5273.7
+NP-18325,"Naresj Patel",North,1713.84
+VD-21670,"Valerie Dominguez",Central,2106.5
+PB-19210,"Phillip Breyer","North Asia",5268.69
+EB-14110,"Eugene Barchas",Central,3069.74
+KF-16285,"Karen Ferguson",West,6213.18
+BP-11230,"Benjamin Patterson","Central Asia",1878.72
+RR-19525,"Rick Reed",Caribbean,1696.64
+BS-11365,"Bill Shonely",Central,2402.87
+JE-15745,"Joel Eaton",Central,2453.43
+DP-13105,"Dave Poirier",Oceania,2526.93
+NP-18700,"Nora Preis",West,3610.85
+AH-30,"Aaron Hawkins",Africa,3817.26
+DM-13015,"Darrin Martin",East,2799.96
+GT-14635,"Grant Thornton",South,7999.98
+PO-18865,"Patrick O'Donnell",North,4141.02
+DL-12865,"Dan Lawera",Oceania,2875.1
+JB-16000,"Joy Bell-","Southeast Asia",3200.6
+BF-11005,"Barry Franz","Central Asia",8141.07
+VG-21805,"Vivek Grady","Central Asia",5667.87
+GT-14710,"Greg Tran",North,5785.02
+ZC-21910,"Zuschuss Carroll",Central,3018.62
+SC-20095,"Sanjit Chand",Central,9449.95
+EB-13840,"Ellis Ballard",Central,2092.5
+AP-10915,"Arthur Prichep","North Asia",2761.2
+SW-20275,"Scott Williamson","Central Asia",2174.13
+JH-15820,"John Huston",South,3473.14
+LC-16885,"Lena Creighton",East,3050.38
+TG-11640,"Trudy Glocke",EMEA,2108.64
+HR-14830,"Harold Ryan",West,2399.96
+DG-3300,"Deirdre Greer",Africa,2582.16
+SG-20470,"Sheri Gordon","Central Asia",1526.52
+FH-14365,"Fred Hopkins",West,3149.93
+GP-14740,"Guy Phonely","Central Asia",3662.0699999999997
+MW-18220,"Mitch Webber",Oceania,4191.51
+PO-18850,"Patrick O'Brill",South,4367.9
+CS-12460,"Chuck Sachs","Central Asia",3063.27
+KD-16495,"Keith Dawkins",East,4643.8
+MS-17980,"Michael Stewart",Central,4473
+KC-16675,"Kimberly Carter",Central,1502.01
+DB-13405,"Denny Blanton","North Asia",5049
+JD-15895,"Jonathan Doherty",South,2104.55
+DK-13090,"Dave Kipp",South,2188.05
+CS-11845,"Cari Sayre","Central Asia",1920.36
+EM-14200,"Evan Minnotte",North,1704
+DW-3480,"Dianna Wilson",EMEA,1858.68
+AS-10225,"Alan Schoenberger","North Asia",3298.26
+ST-20530,"Shui Tom",Central,2443.48
+BW-1065,"Barry Weirich",Africa,3808.8
+LA-16780,"Laura Armstrong","Southeast Asia",3427.15
+AB-10150,"Aimee Bixby",North,3441.69
+JH-15820,"John Huston",Oceania,2863.35
+CM-12385,"Christopher Martinez",South,6354.95
+BE-11410,"Bobby Elias",Central,1487.4
+SZ-20035,"Sam Zeldin","North Asia",3200.04
+RM-19375,"Raymond Messe","Central Asia",2301
+HG-14845,"Harry Greene",Central,5729.35
+DP-3105,"Dave Poirier",Africa,5301.24
+AR-10540,"Andy Reiter",Central,5443.96
+TP-21415,"Tom Prescott",East,4416.17
+JB-16000,"Joy Bell-",Central,3219.9
+AM-10705,"Anne McFarland","Southeast Asia",2487.81
+AB-255,"Alejandro Ballentine",Africa,2266.44
+RP-19270,"Rachel Payne",Oceania,3068.36
+BK-11260,"Berenike Kampe","Central Asia",3728.43
+JM-15250,"Janet Martin","North Asia",1581.48
+LW-16990,"Lindsay Williams",West,1685.88
+NZ-18565,"Nick Zandusky",Central,2432.16
+SV-10815,"Stuart Van",Canada,3863.88
+SC-20695,"Steve Chapman","Southeast Asia",2465.82
+NC-18625,"Noah Childs",Oceania,1847.52
+NF-18385,"Natalie Fritzler",Central,2899.89
+NZ-18565,"Nick Zandusky",Oceania,2891.7
+PM-18940,"Paul MacIntyre",Central,2016.85
+MZ-17335,"Maria Zettner",Central,3155.54
+HM-4980,"Henry MacAllister",Africa,3856.14
+RW-19540,"Rick Wilson",Oceania,3524.47
+LH-17155,"Logan Haushalter",Central,2167.3
+FH-14365,"Fred Hopkins",North,2556
+KM-16660,"Khloe Miller",Central,1469.25
+PO-18865,"Patrick O'Donnell",Central,4448.83
+AB-10060,"Adam Bellavance",West,2036.86
+AB-10060,"Adam Bellavance",South,2472.66
+DB-13060,"Dave Brooks",Oceania,3739.18
+VM-21685,"Valerie Mitchum",Central,2570.87
+BS-11365,"Bill Shonely",East,9099.93
+DM-13525,"Don Miller",Central,2875.77
+NM-18520,"Neoma Murray",South,1741.8
+LC-16885,"Lena Creighton",Oceania,1601.64
+RO-19780,"Rose O'Brian","North Asia",3670.8
+SB-20185,"Sarah Brown",West,2973.32
+EM-14065,"Erin Mull",Central,1900.95
+RS-19765,"Roland Schwarz",West,1261.33
+ON-18715,"Odella Nelson",Central,4544.1
+VS-21820,"Vivek Sundaresam","North Asia",1455.12
+CM-12115,"Chad McGuire",Oceania,1943.19
+TB-21400,"Tom Boeckenhauer",East,6999.96
+AB-10105,"Adrian Barton",Central,9892.74
+JK-15325,"Jason Klamczynski",Oceania,1695.87
+RP-19270,"Rachel Payne",Central,1505.98
+DW-13540,"Don Weiss","Southeast Asia",1954.17
+PS-19045,"Penelope Sewall",South,2244.48
+CC-12370,"Christopher Conant",East,8399.98
+TC-21295,"Toby Carlisle",East,1628.82
+GM-14440,"Gary McGarr",South,1213.19
+SV-20815,"Stuart Van","Central Asia",1590.6
+MM-17920,"Michael Moore","North Asia",2330.64
+JK-16120,"Julie Kriz","Southeast Asia",3278.58
+EM-14200,"Evan Minnotte","Southeast Asia",3741.52
+DJ-13510,"Don Jones",West,1603.14
+PM-18940,"Paul MacIntyre","Southeast Asia",3637.6
+AT-10435,"Alyssa Tate",North,2455.88
+AB-10015,"Aaron Bergman","North Asia",1024.68
+RP-19390,"Resi PÃ¶lking",Central,2807.84
+MJ-17740,"Max Jones",West,4476.8
+PV-18985,"Paul Van Hugh",South,2297.96
+SB-20290,"Sean Braxton",South,2671.41
+SM-10005,"Sally Matthias",Africa,3834
+KH-16330,"Katharine Harms","Southeast Asia",3501.74
+MP-18175,"Mike Pelletier",Oceania,1725.46
+LH-17020,"Lisa Hazard","North Asia",1583.7
+ND-18370,"Natalie DeCherney",East,1931.04
+CR-12625,"Corey Roper",Oceania,2760.35
+NC-18625,"Noah Childs","Central Asia",3078.72
+GM-14680,"Greg Matthias",Central,1983.14
+RA-19945,"Ryan Akin",Central,1112.78
+DB-13060,"Dave Brooks",Central,3616.5
+BW-11110,"Bart Watters",Central,3059.98
+RF-19735,"Roland Fjeld",Oceania,2892.11
+JH-15820,"John Huston",Central,3263.4
+AG-10675,"Anna Gayman",Central,2396.27
+DM-12955,"Dario Medina",Central,3117.09
+KD-16270,"Karen Daniels",East,4899.93
+BE-11335,"Bill Eplett",North,1888.7
+SO-20335,"Sean O'Donnell","North Asia",3000.78
+DK-12835,"Damala Kotsonis",South,3801.63
+LC-7050,"Liz Carlisle",EMEA,5211.12
+CG-12520,"Claire Gute",Oceania,3569.64
+TB-21280,"Toby Braunhardt",Central,1287.45
+HG-15025,"Hunter Glantz","Southeast Asia",2910.08
+AD-10180,"Alan Dominguez","Southeast Asia",3126.4
+BP-11155,"Becky Pak",North,5276.99
+AA-10480,"Andrew Allen","Southeast Asia",2645.38
+RL-19615,"Rob Lucas",Oceania,1637.01
+CS-12505,"Cindy Stewart",East,4499.99
+SW-20245,"Scot Wooten","Southeast Asia",2645.38
+TA-21385,"Tom Ashbrook",East,2399.6
+BW-11110,"Bart Watters","North Asia",3238.31
+YC-21895,"Yoseph Carroll",North,2291.81
+JM-15580,"Jill Matthias",North,2124.5
+MZ-7335,"Maria Zettner",EMEA,2757.78
+JF-15295,"Jason Fortune-",South,1549.98
+JL-15835,"John Lee",South,2624.99
+DJ-3510,"Don Jones",EMEA,3146.4
+MF-18250,"Monica Federle",Central,2456.62
+TC-21295,"Toby Carlisle",Central,2228.64
+JE-15610,"Jim Epp",South,2999.95
+CP-12340,"Christine Phan","Central Asia",4001.04
+EH-14125,"Eugene Hildebrand",Central,4876.88
+NC-18340,"Nat Carroll",Oceania,1788.82
+JS-16030,"Joy Smith","Southeast Asia",1242.59
+AM-10360,"Alice McCarthy",North,4453.05
+JF-15190,"Jamie Frazer","Southeast Asia",2673.36
+AB-10015,"Aaron Bergman",Oceania,2046.2
+JG-15160,"James Galang",North,5451.3
+DP-13390,"Dennis Pardue",West,4535.98
+AG-10330,"Alex Grayson","Southeast Asia",1722.28
+GK-14620,"Grace Kelly",West,2575.94
+NF-18475,"Neil FranzÃ¶sisch",Central,1007.42
+YC-21895,"Yoseph Carroll",East,2934.33
+DR-12940,"Daniel Raglin",Oceania,4624.29
+NB-18655,"Nona Balk",Central,1066.45
+NM-18445,"Nathan Mautz","North Asia",957.6
+TA-21385,"Tom Ashbrook",Oceania,4864.32
+NP-18670,"Nora Paige",East,2154.9
+SC-20380,"Shahid Collister","Southeast Asia",1433.84

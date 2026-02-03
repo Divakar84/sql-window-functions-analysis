@@ -1,0 +1,5 @@
+1. Customers from certain regions consistently generate higher total sales, indicating strong regional demand.
+
+2. Month-over-month growth analysis reveals seasonal fluctuations, with some months showing negative growth.
+
+3. Technology and Office Supplies categories dominate the top-performing products across most categories.
